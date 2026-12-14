@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=DOCID_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  docid://host/doctor/query/report,docid://host/doctor/query/report,connector,read
+  docid://host/document/query/evaluate,docid://host/document/query/evaluate,connector,read
+  docid://host/document/query/identify,docid://host/document/query/identify,connector,read
+  docid://host/document/query/reconcile,docid://host/document/query/reconcile,connector,read

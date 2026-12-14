@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:1e54445f4dd09a73ab2e68a5ab6226d12b5f77cd6e494fd49f8307c060028042",
+      "effects": [
+        "read"
+      ],
+      "id": "docid://host/doctor/query/report",
+      "scheme": "docid",
+      "source_id": "DOCID_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_docid/connector.manifest.json",
+      "uri": "docid://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:1e54445f4dd09a73ab2e68a5ab6226d12b5f77cd6e494fd49f8307c060028042",
+      "effects": [
+        "read"
+      ],
+      "id": "docid://host/document/query/evaluate",
+      "scheme": "docid",
+      "source_id": "DOCID_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_docid/connector.manifest.json",
+      "uri": "docid://host/document/query/evaluate"
+    },
+    {
+      "content_sha256": "sha256:1e54445f4dd09a73ab2e68a5ab6226d12b5f77cd6e494fd49f8307c060028042",
+      "effects": [
+        "read"
+      ],
+      "id": "docid://host/document/query/identify",
+      "scheme": "docid",
+      "source_id": "DOCID_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_docid/connector.manifest.json",
+      "uri": "docid://host/document/query/identify"
+    },
+    {
+      "content_sha256": "sha256:1e54445f4dd09a73ab2e68a5ab6226d12b5f77cd6e494fd49f8307c060028042",
+      "effects": [
+        "read"
+      ],
+      "id": "docid://host/document/query/reconcile",
+      "scheme": "docid",
+      "source_id": "DOCID_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_docid/connector.manifest.json",
+      "uri": "docid://host/document/query/reconcile"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "DOCID_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_docid/connector.registry.policy",
+  "spec_sha256": "sha256:c2793fc7b9e803ff4652b4bed9b362d878df5fa8aca97d0e025ce646bd6c3311",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
