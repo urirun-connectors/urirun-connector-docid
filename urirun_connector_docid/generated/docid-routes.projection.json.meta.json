@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:63a73659c0042f722ae871256a753b0752d1c5de1d2c92894f0723cfd2732f06",
+  "entryCount": 4,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:378684a01b36b0c0f0080f233d4c3936435f65e897fc5068a9547b91278395f7",
+      "format": "toon@1",
+      "path": "urirun_connector_docid/generated/docid-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "DOCID_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:329bcfdbf68761baa610cc37932d33ec99a09e24e969c21ca313e9da78758e11",
+  "source": "urirun_connector_docid/connector.registry.policy",
+  "specSha256": "sha256:c2793fc7b9e803ff4652b4bed9b362d878df5fa8aca97d0e025ce646bd6c3311",
+  "target": "urirun_connector_docid/generated/docid-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
